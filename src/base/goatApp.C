@@ -27,7 +27,9 @@ goatApp::registerAll(Factory & f, ActionFactory & af, Syntax & syntax)
   Registry::registerObjectsTo(f, {"goatApp"});
   Registry::registerActionsTo(af, {"goatApp"});
 
-  /* register custom execute flags, action syntax, etc. here */
+  registerSyntax("SpeciesTransportAction", "SpeciesTransport");
+  registerSyntax("SpeciesTransportAction", "SpeciesTransport/*");
+
 }
 
 void

@@ -1,6 +1,5 @@
-goat
+MSR-GOAT
 =====
 
-Fork "goat" to create a new MOOSE-based application.
+Molten Salt Reactor (MSR) General Optimized Analysis Toolkit (GOAT)
 
-For more information see: [https://mooseframework.inl.gov/getting_started/new_users.html#create-an-app](https://mooseframework.inl.gov/getting_started/new_users.html#create-an-app)
